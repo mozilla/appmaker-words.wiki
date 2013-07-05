@@ -83,3 +83,8 @@ Summer 2013
 
 One of the milestones for the project will be a set of testing sessions / demos at Campus Party UK in September 2013. The goal of those sessions is to validate with people who are "likely" but not actively targeted potential users, and to see what about AppMaker resonates with them, whether the "pitch" is exciting, and, most importantly, what about the actual authoring experience works for them or not.
 
+Roadmap
+------
+
+We'll be prioritizing stories, which we're tracking as Github Issues in this repo: https://github.com/mozilla/appmaker-words/issues
+
