@@ -20,12 +20,37 @@ range fromcreative satisfaction of "having made a thing that looks & feels real"
 
 The grand goal of AppMaker is for millions of people to be able to create apps that give them utility or joy.  It need not be through the use of our software, although we expect that we'll h ave to build or assemble parts of that whole product experience, partner for parts of it, and work with many, many people to both get input into both what the product should be, how our stuff does or doesn't meet the needs of real people, and how to get the software in front of the right users.
 
+Who is this for?
+--------------
+1) Basic to advanced users (create from desktop and mobile)
+2) Basic users (create from mobile)
+3) FFOS emerging market audience (Brazil)
+* Phone first, no desktop
+* WiFi no prevalent
+* data limits are small
+* Want to keep in touch with friends and family
+* C-class or middle Class
+* Looking for the best deal
+* They buy high tech devices for communication, that is reasonably priced
+* Money is familial
+* People who aren't developers and want to make apps
+* They want to make apps they care about
+* Local context
+* They want to make apps for their friends and family
+
+User needs:
+* Creativity
+* Empowerment
+* Further daily-life
+* Distribute to social circle
+
+
 What would users actually do
 --------------
 
 We're currently exploring two basic onboarding paths, and three "advanced" modes.
 
-### Creative path 1: Remixable apps
+### Creative path 1 / Creating from desktop: Remixable apps
 
 We have a hypothesis that there are some apps which, if they were made "remixable", would satisfy many use cases. Remixing in this context refers to the ability of end-user to take an existing app (built with that capability built in)
 and do the "mobile" equivalent of copy & paste: on the device, take the app and make a new app that is customized by the user, and republished at a new endpoint from where it can be distributed anew.  (there are issues of credit
@@ -33,7 +58,7 @@ and licensing to deal with -- we'll build in and assume licensing models that en
 
 We are identifying several such template remixable apps, which will help us identify the challenges to making remixable apps, and test whether both the specific apps and the notion of remixable apps have user appeal.
 
-### Creative path 2: Author new apps on desktop for use on phone only
+### Creative path 2 / Creating from mobile: Author new apps on desktop for use on phone only
 
 Web technology has matured enough that most browsers are now capable of fluid, interactive "wysiwyg" tools. We will make an in-browser tool that lets users layout simple components in a layout simulator on a desktop configuration, with minimal "hooking up" of components and minimal navigational support, so that a novice can experience the full cycle of layout / configure / deploy, and make an app that they created.
 
@@ -87,4 +112,3 @@ Roadmap
 ------
 
 We'll be prioritizing stories, which we're tracking as Github Issues in this repo: https://github.com/mozilla/appmaker-words/issues
-
