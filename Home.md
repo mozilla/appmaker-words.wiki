@@ -22,9 +22,8 @@ The grand goal of AppMaker is for millions of people to be able to create apps t
 
 Who is this for?
 --------------
-1. Basic to advanced users (create from desktop and mobile)
-1. Basic users (create from mobile)
-1. FFOS emerging market audience (Brazil)
+1. Basic users (create from mobile) & FFOS emerging market audience (Brazil)
+11. Basic to advanced users (create from desktop and mobile)
 
 * Phone first, no desktop
 * WiFi no prevalent
