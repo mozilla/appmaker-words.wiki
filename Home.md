@@ -25,24 +25,24 @@ Who is this for?
 1. Basic to advanced users (create from desktop and mobile)
 1. Basic users (create from mobile) & FFOS emerging market audience (Brazil)
 
-* Phone first, no desktop
-* WiFi no prevalent
-* data limits are small
-* Want to keep in touch with friends and family
-* C-class or middle Class
-* Looking for the best deal
-* They buy high tech devices for communication, that is reasonably priced
+* Users have a phone first, and no desktop machine
+* At their homes, WiFi is not prevalent
+* Wifi data limits are small, if they have Wifi
+* They want to keep in touch with friends and family
+* FFOS is targeting the C-class or middle class in Brazil
+* Users are looking for the best deal
+* Users buy high tech devices for communication, but it needs to be reasonably priced
 * Money is familial
-* People who aren't developers and want to make apps
-* They want to make apps they care about
-* Local context
-* They want to make apps for their friends and family
+* Generally, we want users who aren't developers, but want to make apps
 
 User needs:
 * Creativity
 * Empowerment
 * Further daily-life
 * Distribute to social circle
+* They want to make apps they care about
+* They want to make apps that have a local context
+* They want to make apps for their friends and family
 
 
 What would users actually do
