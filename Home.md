@@ -50,7 +50,7 @@ What would users actually do
 
 We're currently exploring two basic onboarding paths, and three "advanced" modes.
 
-### Creative path 1 / Creating from desktop: Remixable apps
+### Creative path 1 / Creating from mobile: Remixable apps
 
 We have a hypothesis that there are some apps which, if they were made "remixable", would satisfy many use cases. Remixing in this context refers to the ability of end-user to take an existing app (built with that capability built in)
 and do the "mobile" equivalent of copy & paste: on the device, take the app and make a new app that is customized by the user, and republished at a new endpoint from where it can be distributed anew.  (there are issues of credit
@@ -58,7 +58,7 @@ and licensing to deal with -- we'll build in and assume licensing models that en
 
 We are identifying several such template remixable apps, which will help us identify the challenges to making remixable apps, and test whether both the specific apps and the notion of remixable apps have user appeal.
 
-### Creative path 2 / Creating from mobile: Author new apps on desktop for use on phone only
+### Creative path 2 / Creating from desktop: Author new apps on desktop for use on phone only
 
 Web technology has matured enough that most browsers are now capable of fluid, interactive "wysiwyg" tools. We will make an in-browser tool that lets users layout simple components in a layout simulator on a desktop configuration, with minimal "hooking up" of components and minimal navigational support, so that a novice can experience the full cycle of layout / configure / deploy, and make an app that they created.
 
