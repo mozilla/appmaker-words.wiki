@@ -69,7 +69,7 @@ a prescriptive proportional layout model, a default widget set and skin, and gen
 ### Upleveling 1: Component authoring with UI support 
 
 If people want to create new lego blocks, we want to provide a level of compositionality which is not quite at the level of raw HTML/JS, as that requires a lot of formal programming knowledge.  We will be exploring at least
-two approaches: a 'wires and boxes' programming model, such as MeeMoo; a 'block language' like Waterbear (a webby  version of MIT's Scratch).
+two approaches: a 'wires and boxes' programming model, such as [MeeMoo](http://meemoo.org/); a 'block language' like [Waterbear](http://waterbearlang.com/) (a webby  version of MIT's Scratch).
 
 ### Upleveling 2: Code editing
 
