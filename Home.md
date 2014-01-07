@@ -89,11 +89,11 @@ need (broadly: HTML5 + device APIs and app manifest and the like, all en route t
 scenarios.
 
 * A higher-level language for lego-block-like assembly of "parts of apps".  We're pretty excited about Web Components and will be figuring out how to build on the shoulders of projects like the Web Components standard, x-tags,
-Polymer (http://www.polymer-project.org/) and others to identify an abstraction layer that is "good enough" for our users' needs.  This is a hard problem, and we'll be very happy if we find 80% solutions.
+[Polymer](http://www.polymer-project.org/) and others to identify an abstraction layer that is "good enough" for our users' needs.  This is a hard problem, and we'll be very happy if we find 80% solutions.
 
-* A place to publish these lego blocks.  We'll probably start with a fork of the MakeAPI (URL to spec?) that's used by the Webmaker project, with plans to merge that fork back in mainline once it's proven its worth. 
+* A place to publish these lego blocks.  We'll probably start with a fork of the [MakeAPI](https://github.com/mozilla/MakeAPI/#readme) that's used by the Webmaker project, with plans to merge that fork back in mainline once it's proven its worth. 
 
-* A layout tool.  Our users  should be able to go a website, use an appropriately easy and simple tool to create a set of web assets which when deployed through an 'appstore' does what they want.  This layout tool will import components and assets from the makeAPI at first, although the intent is to have other asset stores.
+* A layout tool.  Our users  should be able to go a website, use an appropriately easy and simple tool to create a set of web assets which when deployed through an 'appstore' does what they want.  This layout tool will import components and assets from the MakeAPI at first, although the intent is to have other asset stores.
 
 Assumptions
 ----------------
