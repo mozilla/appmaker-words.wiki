@@ -1,4 +1,4 @@
-AppMaker -- why, what, how
+Appmaker -- why, what, how
 ==============
 
 Note: this is as draft as draft gets.  Nothing expressed here is at the level of agreed upon, let alone committed to.  Just words.
@@ -15,10 +15,10 @@ could be creating your own web app.
 Long term goals
 ------
 
-AppMaker is a set of initiatives to see if that's possible -- can we make the ability to create a mobile app drastically more accessible to a brand new set of app creators who are not self-identified as developers, and are primarily motivated by something other than "desire to learn the web".  We expect their motivations will
+Appmaker is a set of initiatives to see if that's possible -- can we make the ability to create a mobile app drastically more accessible to a brand new set of app creators who are not self-identified as developers, and are primarily motivated by something other than "desire to learn the web".  We expect their motivations will
 range from creative satisfaction of "having made a thing that looks & feels real" to a desire to have an app to send to clients of an small neighborhood offline service business.
 
-The grand goal of AppMaker is for millions of people to be able to create apps that give them utility or joy.  It need not be through the use of our software, although we expect that we'll have to build or assemble parts of that whole product experience, partner for parts of it, and work with many, many people to both get input into both what the product should be, how our stuff does or doesn't meet the needs of real people, and how to get the software in front of the right users.
+The grand goal of Appmaker is for millions of people to be able to create apps that give them utility or joy.  It need not be through the use of our software, although we expect that we'll have to build or assemble parts of that whole product experience, partner for parts of it, and work with many, many people to both get input into both what the product should be, how our stuff does or doesn't meet the needs of real people, and how to get the software in front of the right users.
 
 Who is this for?
 --------------
@@ -106,7 +106,7 @@ Requirements will change with user feedback: there are a bunch of assumptions an
 Summer 2013
 ----------
 
-One of the milestones for the project will be a set of testing sessions / demos at Campus Party UK in September 2013. The goal of those sessions is to validate with people who are "likely" but not actively targeted potential users, and to see what about AppMaker resonates with them, whether the "pitch" is exciting, and, most importantly, what about the actual authoring experience works for them or not.
+One of the milestones for the project will be a set of testing sessions / demos at Campus Party UK in September 2013. The goal of those sessions is to validate with people who are "likely" but not actively targeted potential users, and to see what about Appmaker resonates with them, whether the "pitch" is exciting, and, most importantly, what about the actual authoring experience works for them or not.
 
 Roadmap
 ------
