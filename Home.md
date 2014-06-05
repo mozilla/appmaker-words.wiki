@@ -107,4 +107,4 @@ Requirements will change with user feedback: there are a bunch of assumptions an
 Roadmap
 ------
 
-We'll be prioritizing stories, which we're tracking as Github Issues in this repo: https://github.com/mozilla/appmaker-words/issues
+We'll be prioritizing stories, which we're tracking as Github Issues in this repo: https://github.com/mozilla-appmaker/appmaker/issues
