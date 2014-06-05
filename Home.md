@@ -103,10 +103,6 @@ Firefox+Android: We'll be targeting the web stack that Mozilla is currently buil
 Requirements will change with user feedback: there are a bunch of assumptions and hypotheses in the plan set above.  It is exceedingly likely that many of these are wrong.  We will do our best to appropriately challenge these assumptions based on actual user feedback.
 
 
-Summer 2013
-----------
-
-One of the milestones for the project will be a set of testing sessions / demos at Campus Party UK in September 2013. The goal of those sessions is to validate with people who are "likely" but not actively targeted potential users, and to see what about Appmaker resonates with them, whether the "pitch" is exciting, and, most importantly, what about the actual authoring experience works for them or not.
 
 Roadmap
 ------
